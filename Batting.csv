@@ -1,0 +1,11 @@
+Match_ID,Innings,Team,Player_Name,Runs,Balls,Fours,Sixes,Dismissal_Type
+IND_AUS_001,1,India,Rohit Sharma,48,32,6,2,Caught
+IND_AUS_001,1,India,Virat Kohli,62,45,5,2,Not Out
+IND_AUS_001,1,India,Suryakumar Yadav,35,18,3,2,Bowled
+IND_AUS_001,1,India,Hardik Pandya,25,14,2,1,Caught
+IND_AUS_001,1,India,Ravindra Jadeja,10,6,1,0,Run Out
+IND_AUS_001,2,Australia,David Warner,55,38,7,1,Caught
+IND_AUS_001,2,Australia,Travis Head,30,20,4,1,Bowled
+IND_AUS_001,2,Australia,Steve Smith,28,22,2,1,LBW
+IND_AUS_001,2,Australia,Glenn Maxwell,22,12,1,2,Caught
+IND_AUS_001,2,Australia,Marcus Stoinis,18,10,2,1,Caught
